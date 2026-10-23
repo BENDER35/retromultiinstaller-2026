@@ -1,6 +1,6 @@
 #!/bin/bash
 pwddir=$(pwd)
-$pwddir/../commonscripts/instalator.sh wget build-essential gcc libncurses5-dev libffi-dev libgl1-mesa-dev libx11-dev libxext-dev libxrender-dev libxrandr-dev libxpm-dev libtinfo5 libgpm-dev
+$pwddir/../commonscripts/instalator.sh wget build-essential gcc libncurses-dev libffi-dev libgl1-mesa-dev libx11-dev libxext-dev libxrender-dev libxrandr-dev libxpm-dev libtinfo6 libgpm-dev
 utilindex="freebasic"
 toolpath="/opt/linuxutils/$utilindex"
 architech=`uname -m`

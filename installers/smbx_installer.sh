@@ -4,7 +4,7 @@ toolname="smbx"
 toolurl="https://github.com/Wohlstand/TheXTech"
 pathdest="/opt/linuxgames"
 pathgame=$HOME"/.PGE_Project/thextech/"
-$pwddir/../commonscripts/instalator.sh wget 7z build-essential gcc g++ git cmake ninja-build libsdl2-dev libpng-dev libjpeg-dev
+$pwddir/../commonscripts/instalator.sh wget p7zip-full build-essential gcc g++ git cmake ninja-build libsdl2-dev libpng-dev libjpeg-dev
 source $pwddir/../commonscripts/makeopenchangetodir.sh $pathdest
 $pwddir/../commonscripts/gitinstaller.sh $toolurl $toolname
 cd $toolname

@@ -1,7 +1,7 @@
 #!/bin/bash
 #Cannonball Out Run emulator
 pwddir=$(pwd)
-$pwddir/../commonscripts/instalator.sh build-essential cmake libsdl2-dev git libboost-dev pip3 libopengl-dev libglu1-mesa-dev
+$pwddir/../commonscripts/instalator.sh build-essential cmake libsdl2-dev git libboost-dev python3-pip libopengl-dev libglu1-mesa-dev
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxemus
 #sudo apt remove -y cmake
 #sudo pip3 install cmake --upgrade
