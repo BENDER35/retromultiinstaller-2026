@@ -14,4 +14,24 @@ all Thunderbird Mail client
 x86_64|armv7l|aarch64 Vivaldi Web Browser
 x86_64|armv7l|aarch64 ytdlp Multimedia downloader
 all PacketTracer PacketTracer
+all discord discord
+all zoom zoom
+all rustdesk rustdesk
+all webhttrack webhttrack
+all httrack httrack
+all element element
+all signal signal
+all hexchat hexchat
+all kdeconnect kdeconnect
+all ktorrent ktorrent
+all microsoft-edge microsoft-edge
+all midori midori
+all pidgin pidgin
+all waterfox waterfox
+all wireshark wireshark
+all epiphany epiphany
+all filezilla filezilla
+all amule amule
+all parabolic parabolic
+all cloudflare-warp cloudflare-warp
 menu Exit Return to Main Menu

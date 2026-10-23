@@ -11,4 +11,10 @@ all SimulIDE Electronics circuits simulator
 all StopMotion Linux Stop Motion util
 all Typing Software for typing skills
 all Wings3D Advanced Subdivision Modeler
+all klavaro klavaro
+all tuxmath tuxmath
+all tuxpaint tuxpaint
+all tuxtype tuxtype
+all gscan2pdf gscan2pdf
+all tux-vs-dragon tux-vs-dragon
 menu Exit Return to Main Menu

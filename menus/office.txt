@@ -7,4 +7,12 @@ all PDFMixTool Spit/merge/rotate/mix PDF files
 x86|x86_64 PencilProject Make Mockups
 all AbiWord AbiWord
 all Gnumeric Gnumeric
+all libreoffice-base libreoffice-base
+all libreoffice-math libreoffice-math
+all calibre calibre
+all jsignpdf jsignpdf
+all gscan2pdf gscan2pdf
+all okular okular
+all pinta pinta
+all kolourpaint kolourpaint
 menu Exit Return to Main Menu

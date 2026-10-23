@@ -6,4 +6,9 @@ armv7l Retropie Multi Emulationstation Enviroment
 x86|x86_64|aarch64 RetroVM Retro Virtual Machine
 all ZEsarUX ZEsarUX multi emulator
 all RetroArch RetroArch
+all dolphin-emu dolphin-emu
+all dosbox-x dosbox-x
+all genymotion genymotion
+all ruffle ruffle
+all scrcpy scrcpy
 all Exit Return to Emulators Menu

@@ -8,4 +8,38 @@ all StepMania Dance pads game
 all VDrift Great race cars game
 all UWOL Amazing platform game
 all SuperTuxKart SuperTuxKart
+all chocolate-doom chocolate-doom
+all zandronum zandronum
+all doomseeker doomseeker
+all alien-arena alien-arena
+all assaultcube assaultcube
+all drascula drascula
+all ecwolf ecwolf
+all extreme-tux-racer extreme-tux-racer
+all freedoom freedoom
+all freeciv freeciv
+all hedgewars hedgewars
+all librequake librequake
+all lutris lutris
+all gnome-mines gnome-mines
+all pokemmo pokemmo
+all scummvm scummvm
+all sonic-3-air sonic-3-air
+all urban-terror urban-terror
+all xonotic xonotic
+all xash3d xash3d
+all yamagi-quake2 yamagi-quake2
+all q2pro q2pro
+all supertux supertux
+all tux-vs-dragon tux-vs-dragon
+all dr-robotniks-ring-racers dr-robotniks-ring-racers
+all faugus faugus
+all gdoom gdoom
+all zdoom zdoom
+all winecharm winecharm
+all winezgui winezgui
+all tuxmath tuxmath
+all tuxpaint tuxpaint
+all tuxtype tuxtype
+all fortune fortune
 menu Exit Return to Games Menu

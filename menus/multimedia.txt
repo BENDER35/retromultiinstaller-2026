@@ -12,4 +12,16 @@ x86|x86_64 VidCutter Cut and join videos
 all Molotov Molotov (Windows USB)
 all VLCMidi Videolan with MIDI support
 disabled Ytfzf YouTube viewer & editor CLI
+all audacity audacity
+all obs obs
+all kazam kazam
+all kodi kodi
+all vlc vlc
+all smplayer smplayer
+all timidity++ timidity++
+all gimp gimp
+all pinta pinta
+all okular okular
+all kolourpaint kolourpaint
+all ruffle ruffle
 menu Exit Return to Main Menu
