@@ -83,6 +83,9 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ### Consoles
+- [Azahar](https://github.com/azahar-emu/azahar): Nintendo 3DS emulator. ![AppImage binary](./resources/images/icons/appimage.png)
+- [Gngb](https://github.com/gngb): Game Boy emulator. ![From package](./resources/images/icons/package.png)
+- [VisualBoyAdvance](https://github.com/visualboyadvance-m/visualboyadvance-m): Game Boy Advance emulator. ![From package](./resources/images/icons/package.png)
 - [Ares](https://github.com/ares-emulator/ares): Atari, Nintendo, Sega, Sony, NEC, SNK, Microsoft, Coleco, Bandai & Benesse emulator. ![From package](./resources/images/icons/package.png)
 - [BlastEm](https://www.retrodev.com/blastem/): Sega Genesis/Mega Drive, Master System & Game Gear emulator. ![From package](./resources/images/icons/package.png)
 - [DeSmuME](http://desmume.org/): Nintendo DS. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -283,6 +286,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 ## Development (general propouse)
 - [Eclipse](https://www.eclipse.org/): Development tool. ![Pure java](./resources/images/icons/java.png)
 - [Free Pascal](https://www.freepascal.org/) with [Lazarus IDE](https://www.lazarus-ide.org/): Pascal language. ![From package](./resources/images/icons/package.png)
+- [Go language](https://go.dev/): Go programming language. ![From package](./resources/images/icons/package.png)
 - [Haroopad](http://pad.haroopress.com/user.html): Markdown editor. ![From package](./resources/images/icons/package.png)
 - [NetBeans](https://netbeans.apache.org/): Development tool. ![Pure java](./resources/images/icons/java.png)
 - [Rust language](https://www.rust-lang.org): Language similar to C++ created by Mozilla Foundation. ![From package](./resources/images/icons/package.png)
@@ -296,6 +300,8 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Depot MultiSystem](http://liveusb.info/): Make boot USB devices with several systems. Live USB Multiboot. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Eggs](https://sourceforge-net.translate.goog/projects/penguins-eggs): Make your own distro. ![From package](./resources/images/icons/package.png)
 - [Gparted](https://gparted.org): Gnome partition editor with full support. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Cool Old Term](https://github.com/Swordifish90/cool-old-term): Retro terminal emulator. ![From source](./resources/images/icons/source.png)
+- [mdv](https://github.com/axiros/terminal_markdown_viewer): Markdown viewer for terminal. ![From source](./resources/images/icons/source.png)
 - [Ghost XPS](https://www.ghostscript.com/download/gxpsdnld.html): XPS generator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Sunflower](https://sunflower-fm.org): Double panel file explorer. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [MultiBootUSB](https://github.com/mbusb/multibootusb): Install several systems in one pendrive. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -353,6 +359,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Ubercassette](http://www.retroreview.com/iang/UberCassette/): Several 8 bit systems tape converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [TAP2Clean](https://sourceforge.net/projects/tapclean/): TAPClean is a Commodore tape preservation / restoration tool. It will check, repair, and remaster Commodore 64 and VIC 20 TAP or DC2N DMP files (tape images). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [TZX Tools](https://github.com/shred/tzxtools): ZX Spectrum TZX tape files manager. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [TAP2WAV JP](https://github.com/mtfuji/tap2wav): Sharp X1 tape converter (Japanese). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 ### Other retro tools
 - [ConvImgCPC](https://cpcrulez.fr/emulateurs_UTIL-GRA-convimgcpc.htm): Converts images from PC to Amstrad CPC. ![Runs with wine](./resources/images/icons/wine.png)
