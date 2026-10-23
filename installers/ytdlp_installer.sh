@@ -1,4 +1,5 @@
 #!/bin/bash
+pwddir=$(pwd)
 ../commonscripts/instalator.sh wget
 tool="yt-dlp"
 if [ `uname -m` == "x86_64" ]; then

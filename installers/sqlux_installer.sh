@@ -1,4 +1,4 @@
-##/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 destinationpath="/opt/linuxemus/sqlux"
 $pwddir/../commonscripts/instalator.sh git build-essential cmake libsdl2-dev

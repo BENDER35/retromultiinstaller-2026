@@ -5,7 +5,7 @@ software="zesarux"
 carpeta="zesaruxpack" #codigo comprimido zesarux
 latestversionurl="http://51.83.33.13/check_updates/stable.txt"
 versionpack=$(wget $latestversionurl -q -O -)
-if ["$versionpack" == ""]; then
+if [ "$versionpack" == "" ]; then
     versionpack="12.1"
 fi
 echo "ZESarUX $versionpack"

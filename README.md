@@ -410,10 +410,40 @@ Just type ./retroinstaller.sh and select the desired emulator or tool.
 
 
 
+
+## Update
+This menu installs system helpers, package managers and updates:
+
+- **autoinstall**: Install this script in the OS menu.
+- **compress**: compress/uncompress software.
+- **dvd**: DVD support (x86/x86_64).
+- **GParted**: GParted with several formats support.
+- **fonts**: Install special fonts.
+  - **MSCoreFonts**: Microsoft Core Fonts.
+  - **FiraOpen**: Fira OpenType (Firefox OS font).
+- **multiinstall**: Install several software.
+- **synaptic**: Synaptic + gdebi installer.
+- **debsums**: Verify installed package files with debsums.
+- **flatpak**: Flatpak with Flathub support.
+- **snap**: Snap support (Canonical distributions already include snap by default).
+- **updateos**: Update the system.
+- **updateown**: Update this script.
+- **readme**: List of installed software.
+
+
+## Download
+- [ZIP](https://gitlab.com/essential_repos/retromultiinstaller-2026/-/raw/master/releases/retromultiinstaller.zip)
+- [DEB](https://gitlab.com/essential_repos/retromultiinstaller-2026/-/raw/master/releases/retromultiinstaller.deb)
+
 ## About
 For more details see my blogs:
 
 - [Selections of M.O.L](https://malagaoriginalenglish.blogspot.com/) (a selection of articles on English).
 - [Malagueños Originales y Libres](https://malagaoriginal.blogspot.com) (all the articles on Spanish, more complete).
+
+Fork creator addresses:
+- https://www.youtube.com/user/BENDERB35RGBUPLOADER
+- https://rgbbenderuploader.wordpress.com
+- www.twitch.com/bender_loquendero_35
 
 ![Emulator category in GNU/Linux](./resources/images/menu.png)

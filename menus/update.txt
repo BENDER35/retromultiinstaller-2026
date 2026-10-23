@@ -5,6 +5,9 @@ all GParted GParted with several formats support
 all fonts Install special fonts
 menu multiinstall Install several software
 all synaptic Synaptic+gdebi installer
+all debsums Debsums (verify installed package files)
+all flatpak Flatpak with Flathub support
+all snap Snap support (Canonical distros already include snap by default)
 all updateos Update system
 all updateown Update this script
 menu readme List of installed software
