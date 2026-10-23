@@ -7,4 +7,5 @@ all SpeedDreams Great race cars game
 all StepMania Dance pads game
 all VDrift Great race cars game
 all UWOL Amazing platform game
+all SuperTuxKart SuperTuxKart
 menu Exit Return to Games Menu

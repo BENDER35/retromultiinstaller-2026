@@ -1,4 +1,5 @@
 all Licar KISS racing game
 all LTris Tetris clone
 all LPairs Pairs game (with TENTE cards)
+all SuperTux SuperTux
 menu Exit Return to Games Menu

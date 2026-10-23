@@ -9,6 +9,9 @@ all debsums Debsums (verify installed package files)
 all flatpak Flatpak with Flathub support
 all snap Snap support (Canonical distros already include snap by default)
 all updateos Update system
+all winehq-stable WineHQ Stable
+all winehq-devel WineHQ Devel
+all winehq-staging WineHQ Staging
 all updateown Update this script
 menu readme List of installed software
 menu Exit Return to Main Menu

@@ -5,4 +5,6 @@ all GhostXPS Convert OXPS files to PDF
 x86_64|aarch64 Obsidian Visual markdown editor
 all PDFMixTool Spit/merge/rotate/mix PDF files
 x86|x86_64 PencilProject Make Mockups
+all AbiWord AbiWord
+all Gnumeric Gnumeric
 menu Exit Return to Main Menu

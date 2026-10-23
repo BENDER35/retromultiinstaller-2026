@@ -1,0 +1,1 @@
+../commonscripts/instalator.sh virtualbox

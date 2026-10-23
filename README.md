@@ -148,6 +148,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Step Mania](https://www.stepmania.com/): Dance game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [VDrift](http://vdrift.net/): Car race game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [UWOL](https://www.mojontwins.com/juegos_mojonos/uwol-quest-for-money/): Platform game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [SuperTuxKart](https://supertuxkart.net/): Kart racing game. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 ### Remakes
@@ -180,6 +181,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Licar](https://drummyfish.itch.io/licar): Licar, free and selfless KISS racing game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Ltris](https://lgames.sourceforge.io/index.php?project=LTris): Tetris clone. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [LPairs 2](http://lgames.sourceforge.net/LPairs/): Paired images game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [SuperTux](https://www.supertux.org/): Classic 2D platform game. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 ### Games for bash console
@@ -279,6 +281,8 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [GhostXPS](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases): Convert OXPS files to PDF. ![Pure binary](./resources/images/icons/binary.png)
 - [PDFMixTool](https://gitlab.com/scarpetta/pdfmixtool): An application to split, merge, rotate and mix PDF files. ![From source](./resources/images/icons/source.png)
 - [Pencil project](https://pencil.evolus.vn/Downloads.html): Make mockups. ![From package](./resources/images/icons/package.png)
+- [AbiWord](https://www.abisource.com/): Lightweight word processor. ![From package](./resources/images/icons/package.png)
+- [Gnumeric](http://www.gnumeric.org/): Spreadsheet application. ![From package](./resources/images/icons/package.png)
 
 
 ## Mobile tools
@@ -309,6 +313,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Raspberry pi imager](https://www.raspberrypi.com/software/): Burn raspberry pi images in microSD in your GNU/Linux PC. ![From package](./resources/images/icons/package.png)
 - [Ventoy](https://github.com/ventoy): create bootable USB drive for ISO/WIM/IMG/VHD(x)/EFI files. ![From package](./resources/images/icons/package.png)
 - [Virtual Machine Manager](https://virt-manager.org/): Manager KVM/QEMU virtual machines. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [VirtualBox](https://www.virtualbox.org/): Virtualization software. ![From package](./resources/images/icons/package.png)
 - [Tesseract OCR](https://github.com/tesseract-ocr): OCR from console. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
@@ -435,6 +440,9 @@ This menu installs system helpers, package managers and updates:
 - **flatpak**: Flatpak with Flathub support.
 - **snap**: Snap support (Canonical distributions already include snap by default).
 - **updateos**: Update the system.
+- **winehq-stable**: WineHQ Stable.
+- **winehq-devel**: WineHQ Devel.
+- **winehq-staging**: WineHQ Staging.
 - **updateown**: Update this script.
 - **readme**: List of installed software.
 

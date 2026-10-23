@@ -7,4 +7,5 @@ all SunFlower Double panel file explorer
 x86|x86_64 Ventoy Multisystem bootable USB drive
 all Teseract Teseract OCR + ImageMagik
 all VirtManager front-end for KVM/Qemu
+all VirtualBox VirtualBox
 menu Exit Return to Main Menu
