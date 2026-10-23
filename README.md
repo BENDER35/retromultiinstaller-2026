@@ -125,6 +125,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ### Just OS emulators
+- [86Box](https://86box.net/): PC emulator. ![AppImage binary](./resources/images/icons/appimage.png)
 - [DOSBox](https://www.dosbox.com/): DOS systems emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [DOSBox-X](https://dosbox-x.com/): enhaced fork of DOSBox. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [WINE](https://www.winehq.org/): Windows instruction interpreter. ![From package](./resources/images/icons/package.png)
