@@ -318,6 +318,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Ventoy](https://github.com/ventoy): create bootable USB drive for ISO/WIM/IMG/VHD(x)/EFI files. ![From package](./resources/images/icons/package.png)
 - [Virtual Machine Manager](https://virt-manager.org/): Manager KVM/QEMU virtual machines. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [VirtualBox](https://www.virtualbox.org/): Virtualization software. ![From package](./resources/images/icons/package.png)
+- [VMware Workstation](https://www.vmware.com/products/workstation-pro.html): Virtualization software. ![Pure binary](./resources/images/icons/binary.png)
 - [Tesseract OCR](https://github.com/tesseract-ocr): OCR from console. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [CPU-X](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X): System information tool. ![From package](./resources/images/icons/package.png)
 - [Hardinfo](https://github.com/lpereira/hardinfo): System profiler and benchmark. ![From package](./resources/images/icons/package.png)
@@ -341,6 +342,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Telegram Desktop](https://desktop.telegram.org/). Tool to see your Telegram in your PC. ![Pure binary](./resources/images/icons/binary.png)
 - [Thunderbird](https://www.thunderbird.net). E-mail client. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Vivaldi brower](https://www.vivaldi.com): Vivaldi web browser. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Cisco Packet Tracer](https://www.netacad.com/): Network simulator. ![From package](./resources/images/icons/package.png)
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp). Download multimedia from several sources. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 

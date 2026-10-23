@@ -13,4 +13,5 @@ all Zoom Zoom
 all CPU-X CPU-X
 all Hardinfo Hardinfo
 all Htop Htop
+all VMware VMware
 menu Exit Return to Main Menu

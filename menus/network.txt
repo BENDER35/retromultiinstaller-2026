@@ -13,4 +13,5 @@ x86_64 Telegram Telegram Desktop
 all Thunderbird Mail client
 x86_64|armv7l|aarch64 Vivaldi Web Browser
 x86_64|armv7l|aarch64 ytdlp Multimedia downloader
+all PacketTracer PacketTracer
 menu Exit Return to Main Menu
