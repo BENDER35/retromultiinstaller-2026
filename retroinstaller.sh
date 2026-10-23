@@ -21,14 +21,14 @@ function is_missing_dialog_pkg() {
 is_missing_dialog_pkg
 while true; do
     seleccion=$(./commonscripts/menugen.sh $1  | tr '[:upper:]' '[:lower:]')
-    if [ $seleccion == "exit" ] || [ -z "$seleccion" ]; then
+    if [ "$seleccion" == "exit" ] || [ -z "$seleccion" ]; then
         clear
         break
     fi
     if  [ -f "./menus/${seleccion}.txt" ]; then
         ./retroinstaller.sh $seleccion
     else
-        mkdir tmp
+        mkdir -p tmp
         clear
         echo ">>> Installing ${seleccion}..."
         cd tmp
