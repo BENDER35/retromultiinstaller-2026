@@ -5,4 +5,5 @@ all Mednafen Multisystem emulator
 armv7l Retropie Multi Emulationstation Enviroment
 x86|x86_64|aarch64 RetroVM Retro Virtual Machine
 all ZEsarUX ZEsarUX multi emulator
+all RetroArch RetroArch
 all Exit Return to Emulators Menu

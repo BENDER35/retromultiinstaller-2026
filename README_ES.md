@@ -120,6 +120,7 @@ Puedes ver los menus en ingles o espanol segun la configuracion regional.
 - [PCEM](https://pcem-emulator.co.uk): Several classic PCs emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Retropie](https://retropie.org.uk/): Retrocomputing emulator system. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Retro Virtual Machine (by Juan Carlos González Amestoy)](https://www.retrovirtualmachine.org/): Amstrad CPC & ZX Spectrum emulator. ![From package](./resources/images/icons/package.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
+- [RetroArch](https://www.retroarch.com/): Frontend for emulators, game engines and media players. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [ZEsarUX (by Ceśar Hernández Bañó)](https://github.com/chernandezba/zesarux): 8bit computers emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
@@ -287,6 +288,8 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 
 ## Herramientas moviles
 - [scrcpy](https://github.com/Genymobile/scrcpy): Mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Genymotion](https://www.genymotion.com/): Android emulator. ![Pure binary](./resources/images/icons/binary.png)
+- [Waydroid](https://waydro.id/): Android in a Linux container. ![From package](./resources/images/icons/package.png)
 
 ## Desarrollo (proposito general)
 - [Eclipse](https://www.eclipse.org/): Development tool. ![Pure java](./resources/images/icons/java.png)

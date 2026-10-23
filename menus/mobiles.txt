@@ -1,2 +1,4 @@
 all scrcpy Screencopy: plug an Android mobile
+all Genymotion Genymotion
+all Waydroid Waydroid
 menu Exit Return to Main Menu
