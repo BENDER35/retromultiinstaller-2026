@@ -318,6 +318,9 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Virtual Machine Manager](https://virt-manager.org/): Manager KVM/QEMU virtual machines. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [VirtualBox](https://www.virtualbox.org/): Virtualization software. ![From package](./resources/images/icons/package.png)
 - [Tesseract OCR](https://github.com/tesseract-ocr): OCR from console. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [CPU-X](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X): System information tool. ![From package](./resources/images/icons/package.png)
+- [Hardinfo](https://github.com/lpereira/hardinfo): System profiler and benchmark. ![From package](./resources/images/icons/package.png)
+- [Htop](https://htop.dev/): Interactive process viewer. ![From package](./resources/images/icons/package.png)
 
 
 ## Network tools

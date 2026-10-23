@@ -10,4 +10,7 @@ all VirtManager front-end for KVM/Qemu
 all VirtualBox VirtualBox
 all Discord Discord
 all Zoom Zoom
+all CPU-X CPU-X
+all Hardinfo Hardinfo
+all Htop Htop
 menu Exit Return to Main Menu
