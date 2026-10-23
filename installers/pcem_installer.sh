@@ -1,13 +1,15 @@
 #!/bin/bash
 #PCem analisis: https://malagaoriginal.blogspot.com/2018/11/pcem-emulador-de-pcs-antiguos-para.html
-../commonscripts/instalator.sh build-essential libsdl1.2-dev libopenal-dev libwxbase3.0-dev libwxgtk3.0-gtk3-dev automake glibc-source wget libwxgtk3.2-dev
-mkdir pcem
+pwddir=$(pwd)
+$pwddir/../commonscripts/instalator.sh build-essential libsdl1.2-dev libopenal-dev libwxgtk3.2-dev automake glibc-source wget
+mkdir -p pcem
 cd pcem/
-wget -c https://pcem-emulator.co.uk/files/PCemV17Linux.tar.gz -O pcemlinux.tar.gz
-tar -zxvf pcemlinux.tar.gz 
-rm pcemlinux.tar.gz 
+wget -c https://github.com/sarah-walker-pcem/pcem/archive/refs/tags/v17.tar.gz -O pcemv17.tar.gz
+tar -zxvf pcemv17.tar.gz
+rm pcemv17.tar.gz
+cd pcem-17
 ./configure
 make
 sudo make install
-cd ..
-../commonscripts/createshortcuts.sh pcem
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh pcem
