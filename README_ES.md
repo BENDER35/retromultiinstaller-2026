@@ -276,6 +276,18 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 
 
 
+
+### Additional multimedia
+- kazam
+- kodi
+- vlc
+- smplayer
+- timidity++
+- pinta
+- okular
+- kolourpaint
+- ruffle
+
 ## Ofimatica
 - [Autofirma](https://firmaelectronica.gob.es/ciudadanos/descargas): Spanish electronic signature. ![From package](./resources/images/icons/package.png)
 - [Obsidian](https://obsidian.md/): Visual markdown editor. ![Pure binary](./resources/images/icons/binary.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
@@ -466,190 +478,6 @@ Este menu instala utilidades del sistema y gestores de paquetes:
 - [ZIP](https://gitlab.com/essential_repos/retromultiinstaller-2026/-/raw/master/releases/retromultiinstaller.zip)
 - [DEB](https://gitlab.com/essential_repos/retromultiinstaller-2026/-/raw/master/releases/retromultiinstaller.deb)
 
-
-
-## Additional requested software
-
-### Games
-- alien-arena
-- assaultcube
-- chocolate-doom
-- doomseeker
-- dr-robotniks-ring-racers
-- drascula
-- ecwolf
-- extreme-tux-racer
-- faugus
-- fortune
-- freeciv
-- freedoom
-- gdoom
-- gnome-mines
-- hedgewars
-- librequake
-- lutris
-- pokemmo
-- q2pro
-- scummvm
-- sonic-3-air
-- supertux
-- supertuxkart
-- tux-vs-dragon
-- tuxmath
-- tuxpaint
-- tuxtype
-- urban-terror
-- winecharm
-- winezgui
-- xash3d
-- xonotic
-- yamagi-quake2
-- zandronum
-- zdoom
-
-### Emulators
-- dolphin-emu
-- dosbox-x
-- genymotion
-- ruffle
-- scrcpy
-
-### Office
-- abiword
-- calibre
-- gnumeric
-- gscan2pdf
-- jsignpdf
-- kolourpaint
-- libreoffice-base
-- libreoffice-math
-- okular
-- pinta
-
-### Network
-- amule
-- anydesk
-- brave
-- cloudflare-warp
-- discord
-- element
-- epiphany
-- filezilla
-- hexchat
-- httrack
-- kde connect
-- kdeconnect
-- ktorrent
-- librewolf
-- microsoft-edge
-- midori
-- opera
-- parabolic
-- pidgin
-- rustdesk
-- signal
-- teamviewer
-- waterfox
-- webhttrack
-- wireshark
-- zoom
-
-### Development
-- antigravity
-- cargo
-- golang-go
-- jsignpdf
-- npm
-- opencode
-- pipx
-- powershell
-- vagrant
-
-### System tools
-- 86box
-- bleachbit
-- bottles
-- brasero
-- btop
-- cpu-x
-- cubic
-- docker
-- fedora-media-writer
-- flatseal
-- flatsweep
-- gigolo
-- gimp
-- gnome-boxes
-- guidus
-- hardinfo
-- heroic
-- htop
-- hw-probe
-- ia
-- imagemagick
-- impresion
-- k3b
-- kazam
-- kdenlive
-- klavaro
-- kodi
-- linuxbrew
-- mkusb
-- molotov
-- obs-studio
-- openshot
-- packettracer
-- peazip
-- protonup-qt
-- shotcut
-- smplayer
-- spotify
-- steam
-- sweeper
-- synaptic
-- timidity++
-- tor-browser
-- twitch-dl
-- unetbootin
-- upscayl
-- virtualbox
-- visidata
-- vlc
-- vmware
-- weylus
-
-### Multimedia
-- audacity
-- gimp
-- kazam
-- kodi
-- kolourpaint
-- obs
-- okular
-- pinta
-- ruffle
-- smplayer
-- timidity++
-- upscayl
-- vlc
-
-### Education
-- gscan2pdf
-- klavaro
-- tux-vs-dragon
-- tuxmath
-- tuxpaint
-- tuxtype
-
-### Other
-- aisleriot
-- dni-e
-- fnmt-certs
-- google-chrome
-- ksudoku
-- mednaffe
-- open-video-downloader
-- xodus-nexus
 
 
 ## Acerca de

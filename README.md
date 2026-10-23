@@ -139,6 +139,10 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 
+
+### Additional emulators
+- ruffle
+
 ## Games
 ### Power games (you must play)
 - [Game Play Football](https://github.com/vi3itor/GameplayFootball.git): Advanced soccer game. ![From source](./resources/images/icons/source.png)
@@ -212,6 +216,42 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [LUA](https://ubunlog.com/lua-lenguaje-scripting-ubuntu/): Make your own 2D games. ![From package](./resources/images/icons/package.png)
 
 
+
+
+### Additional games
+- chocolate-doom
+- zandronum
+- doomseeker
+- alien-arena
+- assaultcube
+- drascula
+- ecwolf
+- extreme-tux-racer
+- freedoom
+- freeciv
+- hedgewars
+- librequake
+- lutris
+- gnome-mines
+- pokemmo
+- scummvm
+- sonic-3-air
+- urban-terror
+- xonotic
+- xash3d
+- yamagi-quake2
+- q2pro
+- tux-vs-dragon
+- dr-robotniks-ring-racers
+- faugus
+- gdoom
+- zdoom
+- winecharm
+- winezgui
+- tuxmath
+- tuxpaint
+- tuxtype
+- fortune
 
 ## TENTE 3D
 - [MLCad](http://mlcad.lm-software.com/): LDraw editor (Windows using wine). ![Runs with wine](./resources/images/icons/wine.png)
@@ -288,6 +328,17 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Gnumeric](http://www.gnumeric.org/): Spreadsheet application. ![From package](./resources/images/icons/package.png)
 
 
+
+### Additional office
+- libreoffice-base
+- libreoffice-math
+- calibre
+- jsignpdf
+- gscan2pdf
+- okular
+- pinta
+- kolourpaint
+
 ## Mobile tools
 - [scrcpy](https://github.com/Genymobile/scrcpy): Mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Genymotion](https://www.genymotion.com/): Android emulator. ![Pure binary](./resources/images/icons/binary.png)
@@ -305,6 +356,17 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Visual Studio Code](https://code.visualstudio.com/): Visual Studio Code. ![From package](./resources/images/icons/package.png)
 - [VSCodium](https://github.com/VSCodium/vscodium): Visual Studio Code fork without telemetry. ![From package](./resources/images/icons/package.png)
 
+
+
+### Additional development
+- golang-go
+- cargo
+- npm
+- pipx
+- powershell
+- vagrant
+- opencode
+- antigravity
 
 ## Tools for general propouse
 - [Depot MultiSystem](http://liveusb.info/): Make boot USB devices with several systems. Live USB Multiboot. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -328,6 +390,44 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [HWProbe](https://github.com/linuxhw/hw-probe): Hardware probe tool. ![From package](./resources/images/icons/package.png)
 
 
+
+### Additional system tools
+- bottles
+- protonup-qt
+- heroic
+- twitch-dl
+- visidata
+- linuxbrew
+- flatseal
+- flatsweep
+- peazip
+- spotify
+- tor-browser
+- bleachbit
+- sweeper
+- docker
+- klavaro
+- weylus
+- imagemagick
+- brasero
+- kdenlive
+- openshot
+- obs-studio
+- vlc
+- smplayer
+- timidity++
+- kodi
+- kazam
+- cubic
+- fedora-media-writer
+- gigolo
+- guidus
+- impresion
+- mkusb
+- btop
+- gnome-boxes
+- packettracer
+
 ## Network tools
 - [Angry IP Scanner](https://angryip.org): Discover devices and computer in your local network. ![From package](./resources/images/icons/package.png)
 - [AnyDesk](https://anydesk.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
@@ -348,6 +448,24 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Cisco Packet Tracer](https://www.netacad.com/): Network simulator. ![From package](./resources/images/icons/package.png)
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp). Download multimedia from several sources. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
+
+
+### Additional network
+- webhttrack
+- httrack
+- hexchat
+- kdeconnect
+- ktorrent
+- microsoft-edge
+- midori
+- pidgin
+- waterfox
+- wireshark
+- epiphany
+- filezilla
+- amule
+- parabolic
+- cloudflare-warp
 
 ## Web Apps for general propouse
 - [jslogo](https://calormen.com/jslogo): Logo in javascript. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -465,190 +583,6 @@ This menu installs system helpers, package managers and updates:
 - [ZIP](https://gitlab.com/essential_repos/retromultiinstaller-2026/-/raw/master/releases/retromultiinstaller.zip)
 - [DEB](https://gitlab.com/essential_repos/retromultiinstaller-2026/-/raw/master/releases/retromultiinstaller.deb)
 
-
-
-## Additional requested software
-
-### Games
-- alien-arena
-- assaultcube
-- chocolate-doom
-- doomseeker
-- dr-robotniks-ring-racers
-- drascula
-- ecwolf
-- extreme-tux-racer
-- faugus
-- fortune
-- freeciv
-- freedoom
-- gdoom
-- gnome-mines
-- hedgewars
-- librequake
-- lutris
-- pokemmo
-- q2pro
-- scummvm
-- sonic-3-air
-- supertux
-- supertuxkart
-- tux-vs-dragon
-- tuxmath
-- tuxpaint
-- tuxtype
-- urban-terror
-- winecharm
-- winezgui
-- xash3d
-- xonotic
-- yamagi-quake2
-- zandronum
-- zdoom
-
-### Emulators
-- dolphin-emu
-- dosbox-x
-- genymotion
-- ruffle
-- scrcpy
-
-### Office
-- abiword
-- calibre
-- gnumeric
-- gscan2pdf
-- jsignpdf
-- kolourpaint
-- libreoffice-base
-- libreoffice-math
-- okular
-- pinta
-
-### Network
-- amule
-- anydesk
-- brave
-- cloudflare-warp
-- discord
-- element
-- epiphany
-- filezilla
-- hexchat
-- httrack
-- kde connect
-- kdeconnect
-- ktorrent
-- librewolf
-- microsoft-edge
-- midori
-- opera
-- parabolic
-- pidgin
-- rustdesk
-- signal
-- teamviewer
-- waterfox
-- webhttrack
-- wireshark
-- zoom
-
-### Development
-- antigravity
-- cargo
-- golang-go
-- jsignpdf
-- npm
-- opencode
-- pipx
-- powershell
-- vagrant
-
-### System tools
-- 86box
-- bleachbit
-- bottles
-- brasero
-- btop
-- cpu-x
-- cubic
-- docker
-- fedora-media-writer
-- flatseal
-- flatsweep
-- gigolo
-- gimp
-- gnome-boxes
-- guidus
-- hardinfo
-- heroic
-- htop
-- hw-probe
-- ia
-- imagemagick
-- impresion
-- k3b
-- kazam
-- kdenlive
-- klavaro
-- kodi
-- linuxbrew
-- mkusb
-- molotov
-- obs-studio
-- openshot
-- packettracer
-- peazip
-- protonup-qt
-- shotcut
-- smplayer
-- spotify
-- steam
-- sweeper
-- synaptic
-- timidity++
-- tor-browser
-- twitch-dl
-- unetbootin
-- upscayl
-- virtualbox
-- visidata
-- vlc
-- vmware
-- weylus
-
-### Multimedia
-- audacity
-- gimp
-- kazam
-- kodi
-- kolourpaint
-- obs
-- okular
-- pinta
-- ruffle
-- smplayer
-- timidity++
-- upscayl
-- vlc
-
-### Education
-- gscan2pdf
-- klavaro
-- tux-vs-dragon
-- tuxmath
-- tuxpaint
-- tuxtype
-
-### Other
-- aisleriot
-- dni-e
-- fnmt-certs
-- google-chrome
-- ksudoku
-- mednaffe
-- open-video-downloader
-- xodus-nexus
 
 
 ## About
