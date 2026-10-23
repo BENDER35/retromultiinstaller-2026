@@ -199,6 +199,7 @@ Puedes ver los menus en ingles o espanol segun la configuracion regional.
 
 ### Network games
 - [PuyoVS client](https://github.com/puyonexus/puyovs): PuyoVS network client. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [OpenArena](https://www.openarena.ws/): Free first-person shooter (Quake III Arena clone). ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 ### Juegos development
