@@ -9,6 +9,7 @@ x86_64 Shotcut Cut and join videos
 all SpotiFlyer Download music
 x86|x86_64 Upscayl AI Image Upscaler
 x86|x86_64 VidCutter Cut and join videos
+all Molotov Molotov TV
 all VLCMidi Videolan with MIDI support
 disabled Ytfzf YouTube viewer & editor CLI
 menu Exit Return to Main Menu

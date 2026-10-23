@@ -14,4 +14,6 @@ all CPU-X CPU-X
 all Hardinfo Hardinfo
 all Htop Htop
 all VMware VMware
+all Unetbootin Unetbootin
+all HWProbe HWProbe
 menu Exit Return to Main Menu
