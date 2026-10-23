@@ -323,6 +323,8 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 ## Network tools
 - [Angry IP Scanner](https://angryip.org): Discover devices and computer in your local network. ![From package](./resources/images/icons/package.png)
 - [AnyDesk](https://anydesk.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
+- [Discord](https://discord.com/): Voice, video and text chat. ![Pure binary](./resources/images/icons/binary.png)
+- [Zoom](https://zoom.us/): Video conferencing. ![Pure binary](./resources/images/icons/binary.png)
 - [Ásbrú Connection Manager](https://www.asbru-cm.net): Remote terminal sessions organizer. ![From package](./resources/images/icons/package.png)
 - [Brave browser](https://brave.com/): Alternative web browser focused in privacy and avoid adventisements. ![Pure binary](./resources/images/icons/binary.png)
 - [Google Chrome](https://www.google.com/intl/es_es/chrome): Google Chrome web browser. ![From package](./resources/images/icons/package.png)

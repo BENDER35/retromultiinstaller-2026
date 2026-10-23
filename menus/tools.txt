@@ -8,4 +8,6 @@ x86|x86_64 Ventoy Multisystem bootable USB drive
 all Teseract Teseract OCR + ImageMagik
 all VirtManager front-end for KVM/Qemu
 all VirtualBox VirtualBox
+all Discord Discord
+all Zoom Zoom
 menu Exit Return to Main Menu
