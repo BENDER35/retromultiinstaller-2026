@@ -13,7 +13,5 @@ all npm npm
 all pipx pipx
 all powershell powershell
 all vagrant vagrant
-all opencode opencode
-all antigravity antigravity
 all jsignpdf jsignpdf
-menu Exit Return to Main Menu
+menu Exit Return to Main Menu

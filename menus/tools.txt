@@ -61,5 +61,4 @@ all packettracer packettracer
 all molotov molotov
 all hw-probe hw-probe
 all 86box 86box
-all Ollama Ollama
-menu Exit Return to Main Menu
+menu Exit Return to Main Menu

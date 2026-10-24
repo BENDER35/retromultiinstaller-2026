@@ -34,4 +34,7 @@ all filezilla filezilla
 all amule amule
 all parabolic parabolic
 all cloudflare-warp cloudflare-warp
-menu Exit Return to Main Menu
+all ollama ollama
+all antigravity antigravity
+all opencode opencode
+menu Exit Return to Main Menu
