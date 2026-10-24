@@ -386,6 +386,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [CPU-X](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X): System information tool. ![From package](./resources/images/icons/package.png)
 - [Hardinfo](https://github.com/lpereira/hardinfo): System profiler and benchmark. ![From package](./resources/images/icons/package.png)
 - [Htop](https://htop.dev/): Interactive process viewer. ![From package](./resources/images/icons/package.png)
+- [Ollama](https://ollama.com/): Local AI assistant. ![From package](./resources/images/icons/package.png)
 - [Unetbootin](https://unetbootin.github.io/): Create bootable USB drives. ![Pure binary](./resources/images/icons/binary.png)
 - [HWProbe](https://github.com/linuxhw/hw-probe): Hardware probe tool. ![From package](./resources/images/icons/package.png)
 
