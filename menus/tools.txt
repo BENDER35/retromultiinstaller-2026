@@ -5,7 +5,7 @@ x86_64 RPIImager Burn dd images in a microSD (only x86-64)
 x86|x86_64 SQLYog SQLYog Community
 all SunFlower Double panel file explorer
 x86|x86_64 Ventoy Multisystem bootable USB drive
-all Teseract Teseract OCR + ImageMagik
+all tesseract Tesseract OCR + ImageMagick
 all VirtManager front-end for KVM/Qemu
 all VirtualBox VirtualBox
 all Discord Discord
@@ -59,6 +59,6 @@ all btop btop
 all gnome-boxes gnome-boxes
 all packettracer packettracer
 all molotov molotov
-all hw-probe hw-probe
 all 86box 86box
+all mdv mdv terminal markdown viewer
 menu Exit Return to Main Menu

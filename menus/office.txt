@@ -15,4 +15,6 @@ all gscan2pdf gscan2pdf
 all okular okular
 all pinta pinta
 all kolourpaint kolourpaint
+all dni-e DNI electrónico
+all fnmt-certs Certificados FNMT
 menu Exit Return to Main Menu

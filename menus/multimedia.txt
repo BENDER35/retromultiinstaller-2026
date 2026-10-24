@@ -13,7 +13,8 @@ all Molotov Molotov (Windows USB)
 all VLCMidi Videolan with MIDI support
 disabled Ytfzf YouTube viewer & editor CLI
 all audacity audacity
-all obs obs
+all obs-studio OBS Studio
+all open-video-downloader Open Video Downloader
 all kazam kazam
 all kodi kodi
 all vlc vlc

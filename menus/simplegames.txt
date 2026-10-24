@@ -2,4 +2,6 @@ all Licar KISS racing game
 all LTris Tetris clone
 all LPairs Pairs game (with TENTE cards)
 all SuperTux SuperTux
+all aisleriot AisleRiot Solitaire
+all ksudoku KSudoku
 menu Exit Return to Games Menu

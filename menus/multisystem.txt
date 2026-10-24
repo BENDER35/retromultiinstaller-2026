@@ -2,6 +2,7 @@ x86_64 ARESemu Several consoles emulator
 all CPCEC CPCEC ZXCEC emulators
 all Higan Multisystem emulator
 all Mednafen Multisystem emulator
+all mednaffe Mednaffe (Mednafen frontend)
 armv7l Retropie Multi Emulationstation Enviroment
 x86|x86_64|aarch64 RetroVM Retro Virtual Machine
 all ZEsarUX ZEsarUX multi emulator

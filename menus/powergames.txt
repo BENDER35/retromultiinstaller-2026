@@ -42,4 +42,5 @@ all tuxmath tuxmath
 all tuxpaint tuxpaint
 all tuxtype tuxtype
 all fortune fortune
+all xodus-nexus xodus-nexus
 menu Exit Return to Games Menu
