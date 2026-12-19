@@ -1,5 +1,7 @@
 # retromultiinstaller-2026
 
+![Logo](logo.svg)
+
 **retromultiinstaller-2026** proiektua: Linux, Windows, Android (APK) eta Termux-erako eskuragarri.
 
 - Iturria: https://github.com/BENDER35/retromultiinstaller-2026
